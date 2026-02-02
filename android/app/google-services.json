@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "309113908191",
+    "project_id": "w4-burapha29",
+    "storage_bucket": "w4-burapha29.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:309113908191:android:168976ab52d825d403b26a",
+        "android_client_info": {
+          "package_name": "com.example.w4_burapha"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCN5POQN00TuUrwoPuhVrCV-8wPnryDwho"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
